@@ -1,0 +1,5 @@
+pandas
+transformers
+torch
+vllm
+# GPU environment must be resolved for the target CUDA platform.

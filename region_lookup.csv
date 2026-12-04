@@ -1,0 +1,212 @@
+ISO3,Country,RegionID
+BMU,Bermuda,1
+CAN,Canada,1
+USA,United States of America,1
+AIA,Anguilla,2
+ATG,Antigua and Barbuda,2
+BHS,Bahamas,2
+BRB,Barbados,2
+BLZ,Belize,2
+CYM,Cayman Islands,2
+CRI,Costa Rica,2
+CUB,Cuba,2
+DMA,Dominica,2
+DOM,Dominican Republic,2
+SLV,El Salvador,2
+GRD,Grenada,2
+GTM,Guatemala,2
+HTI,Haiti,2
+HND,Honduras,2
+JAM,Jamaica,2
+MEX,Mexico,2
+MSR,Montserrat,2
+NIC,Nicaragua,2
+PAN,Panama,2
+PRI,Puerto Rico,2
+KNA,Saint Kitts and Nevis,2
+LCA,Saint Lucia,2
+VCT,Saint Vincent and the Grenadines,2
+VGB,"Virgin Islands, British",2
+VIR,"Virgin Islands, U.S.",2
+ARG,Argentina,3
+BOL,Bolivia,3
+BRA,Brazil,3
+CHL,Chile,3
+COL,Colombia,3
+ECU,Ecuador,3
+GUY,Guyana,3
+PRY,Paraguay,3
+PER,Peru,3
+SUR,Suriname,3
+URY,Uruguay,3
+VEN,Venezuela,3
+AUT,Austria,4
+BEL,Belgium,4
+CYP,Cyprus,4
+DNK,Denmark,4
+FIN,Finland,4
+FRA,France,4
+DEU,Germany,4
+GRC,Greece,4
+ISL,Iceland,4
+IRL,Ireland,4
+ITA,Italy,4
+LIE,Liechtenstein,4
+LUX,Luxembourg,4
+MLT,Malta,4
+NLD,Netherlands,4
+NOR,Norway,4
+PRT,Portugal,4
+ESP,Spain,4
+SWE,Sweden,4
+CHE,Switzerland,4
+GBR,United Kingdom,4
+ALB,Albania,5
+ARM,Armenia,5
+AZE,Azerbaijan,5
+BLR,Belarus,5
+BIH,Bosnia and Herzegovina,5
+BGR,Bulgaria,5
+HRV,Croatia,5
+CZE,Czech Republic,5
+EST,Estonia,5
+GEO,Georgia,5
+HUN,Hungary,5
+LVA,Latvia,5
+LTU,Lithuania,5
+MDA,Moldova,5
+MKD,North Macedonia,5
+POL,Poland,5
+ROU,Romania,5
+RUS,Russia,5
+SVK,Slovakia,5
+SVN,Slovenia,5
+UKR,Ukraine,5
+BEN,Benin,6
+BFA,Burkina Faso,6
+CPV,Cabo Verde,6
+GNQ,Equatorial Guinea,6
+GMB,Gambia,6
+GHA,Ghana,6
+GIN,Guinea,6
+GNB,Guinea-Bissau,6
+LBR,Liberia,6
+MLI,Mali,6
+MRT,Mauritania,6
+NER,Niger,6
+SEN,Senegal,6
+SLE,Sierra Leone,6
+TGO,Togo,6
+CMR,Cameroon,7
+CAF,Central African Republic,7
+TCD,Chad,7
+COD,Democratic Republic of the Congo,7
+GAB,Gabon,7
+NGA,Nigeria,7
+COG,Republic of the Congo,7
+STP,Sao Tome and Principe,7
+UGA,Uganda,7
+BDI,Burundi,8
+DJI,Djibouti,8
+ERI,Eritrea,8
+ETH,Ethiopia,8
+KEN,Kenya,8
+RWA,Rwanda,8
+SYC,Seychelles,8
+SOM,Somalia,8
+SSD,South Sudan,8
+SDN,Sudan,8
+TZA,Tanzania,8
+AGO,Angola,9
+BWA,Botswana,9
+COM,Comoros,9
+SWZ,Eswatini,9
+LSO,Lesotho,9
+MDG,Madagascar,9
+MWI,Malawi,9
+MUS,Mauritius,9
+MAR,Morocco,9
+MOZ,Mozambique,9
+NAM,Namibia,9
+ZAF,South Africa,9
+ZMB,Zambia,9
+ZWE,Zimbabwe,9
+AFG,Afghanistan,10
+DZA,Algeria,10
+BHR,Bahrain,10
+EGY,Egypt,10
+IRN,Iran,10
+IRQ,Iraq,10
+ISR,Israel,10
+JOR,Jordan,10
+KAZ,Kazakhstan,10
+KWT,Kuwait,10
+KGZ,Kyrgyzstan,10
+LBN,Lebanon,10
+LBY,Libya,10
+OMN,Oman,10
+QAT,Qatar,10
+SAU,Saudi Arabia,10
+SYR,Syria,10
+TJK,Tajikistan,10
+TUN,Tunisia,10
+TUR,Turkey,10
+TKM,Turkmenistan,10
+ARE,United Arab Emirates,10
+UZB,Uzbekistan,10
+YEM,Yemen,10
+BGD,Bangladesh,11
+BTN,Bhutan,11
+BRN,Brunei,11
+KHM,Cambodia,11
+CHN,China,11
+HKG,Hong Kong,11
+IND,India,11
+IDN,Indonesia,11
+JPN,Japan,11
+LAO,Laos,11
+MAC,Macao,11
+MYS,Malaysia,11
+MDV,Maldives,11
+MNG,Mongolia,11
+MMR,Myanmar,11
+NPL,Nepal,11
+PRK,North Korea,11
+PAK,Pakistan,11
+PHL,Philippines,11
+SGP,Singapore,11
+KOR,South Korea,11
+LKA,Sri Lanka,11
+TWN,Taiwan,11
+THA,Thailand,11
+TLS,Timor-Leste,11
+VNM,Vietnam,11
+ASM,American Samoa,12
+AUS,Australia,12
+COK,Cook Islands,12
+FJI,Fiji,12
+PYF,French Polynesia,12
+GUM,Guam,12
+KIR,Kiribati,12
+MHL,Marshall Islands,12
+NCL,New Caledonia,12
+NZL,New Zealand,12
+MNP,Northern Mariana Islands,12
+PLW,Palau,12
+PNG,Papua New Guinea,12
+WSM,Samoa,12
+SLB,Solomon Islands,12
+TON,Tonga,12
+TUV,Tuvalu,12
+VUT,Vanuatu,12
+WLF,Wallis and Futuna,12
+AND,Andorra,4
+CIV,Cote d'Ivoire,6
+XKX,Kosovo,5
+FSM,"Micronesia, Federated States of",12
+MCO,Monaco,4
+MNE,Montenegro,5
+NRU,Nauru,12
+SMR,San Marino,4
+SRB,Serbia,5
+TTO,Trinidad and Tobago,2

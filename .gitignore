@@ -1,0 +1,12 @@
+results/
+__pycache__/
+.venv/
+world_bank/data/
+world_bank/input/
+world_bank/outputs/
+*.Rhistory
+*.RData
+.env
+calibration_checks/
+rebuilt/
+*.pyc

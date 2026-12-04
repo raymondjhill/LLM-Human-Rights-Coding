@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Large language models for longitudinal human-rights coding: research code"
+type: software
+authors:
+  - family-names: Hill
+    given-names: Raymond
+  - family-names: Johfre
+    given-names: Sasha
+  - family-names: Choe
+    given-names: John
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/raymondjhill/LLM-Human-Rights-Coding"
+references:
+  - type: data
+    title: "Data for: Large language models for longitudinal human-rights coding: Evaluation, uncertainty, and data reconstruction"
+    authors:
+      - family-names: Hill
+        given-names: Raymond
+      - family-names: Johfre
+        given-names: Sasha
+      - family-names: Choe
+        given-names: John
+    year: 2026
+    doi: 10.5281/zenodo.24806996
